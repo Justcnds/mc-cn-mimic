@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "id": "cnmimic",
+  "version": "1.0.0",
+  "name": "模仿派对",
+  "description": "MC 声音模仿挑战：落地麦克风随机播放原版或自定义组音效并实时录音，通过纯 Java 多维声学算法打出 0~100 相似度分，支持遥控器连接多台麦克风同题竞技。",
+  "authors": [
+    "没钱买面包のcn"
+  ],
+  "license": "MIT",
+  "icon": "assets/cnmimic/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cnmimic.shell.MimicShellMod"
+    ],
+    "client": [
+      "com.cnmimic.shell.MimicShellMod"
+    ],
+    "modmenu": [
+      "com.cnmimic.shell.MimicModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "cnmimic.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.4",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cnhub": "*"
+  }
+}
