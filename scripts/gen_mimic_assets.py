@@ -1,9 +1,9 @@
 import os
 from PIL import Image, ImageDraw
 
-PROJECT_DIR = r"E:\cursorProject\mc-cn-mimic"
+PROJECT_DIR = r"."
 ICON_PATH = os.path.join(PROJECT_DIR, "src", "shell", "resources", "assets", "cnmimic", "icon.png")
-HUB_ICON_PATH = r"E:\cursorProject\mc-cn-hub\src\hot\resources\assets\cnhub\textures\gui\icons\cnmimic.png"
+HUB_ICON_PATH = r"..\\mc-cn-hub\\src\hot\resources\assets\cnhub\textures\gui\icons\cnmimic.png"
 os.makedirs(os.path.dirname(ICON_PATH), exist_ok=True)
 
 

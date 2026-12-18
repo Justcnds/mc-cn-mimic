@@ -209,7 +209,7 @@ public class MimicShellMod implements ModInitializer, ClientModInitializer {
     }
 
     private static Path resolveHotJarPath() {
-        Path dev = Path.of("E:\\cursorProject\\mc-cn-mimic\\build\\libs\\mc-cn-mimic-hot.jar");
+        Path dev = Path.of("build\\libs\\mc-cn-mimic-hot.jar");
         if (Files.isRegularFile(dev)) return dev;
         Path cfgDir = FabricLoader.getInstance().getConfigDir().resolve("cnmimic");
         Path staged = cfgDir.resolve("hot.jar");
